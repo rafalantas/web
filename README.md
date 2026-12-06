@@ -17,10 +17,12 @@ Then open <http://localhost:4173>.
 - `index.html` — page content and metadata
 - `css/main.css` — responsive site styles
 - `images/rafal.jpg` — existing portrait asset
-- `favicon.ico` — site icon
+- `favicon.svg` — custom RA network mark; `favicon.ico` is retained as a fallback
 - `LICENSE-free.txt` — retained attribution terms for the original Creative CV template
 
 The site uses Google Fonts (Manrope and DM Mono) when a network connection is available, with local sans-serif fallbacks.
+
+The page title, search description, and social-sharing metadata use the “Rafał Antas on the Net” identity.
 
 ## Hosting
 

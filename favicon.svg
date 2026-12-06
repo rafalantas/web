@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RA network mark">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#101922" stroke="#344650" stroke-width="2"/>
+  <text x="9" y="43" fill="#f0f3f1" font-family="Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-2">RA</text>
+  <path d="M43 17h8v8" fill="none" stroke="#d8ff66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="17" r="3" fill="#d8ff66"/>
+  <circle cx="52" cy="25" r="3" fill="#8eb2bb"/>
+</svg>
