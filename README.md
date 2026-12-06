@@ -28,4 +28,6 @@ This repository is a static site served from its root. It has no framework, buil
 
 ## Content notes
 
-The experience timeline is based on the career details already published on the site and confirmed in the referenced conversation. The current Accenture role is shown as **Cloud Migration & Implementation Specialist**. Cloud experience is described as more than eight years, as confirmed by Rafał.
+The experience timeline is based on the career details already published on the site and confirmed in the referenced conversation. It includes cloud platforms supported, PowerShell patching automation for more than 8,000 servers, 24/7 on-call support, client technology-lead responsibilities, on-premises-to-Azure migration and operations, development environment build and restore using Azure DevOps pipelines and Bicep, and Active Directory remediation following an attempted intrusion. The current Accenture role is shown as **Cloud Migration & Implementation Specialist**. Cloud experience is described as more than eight years, as confirmed by Rafał.
+
+Certification dates are reproduced from the previous site as historical information. Current validity has not been confirmed.
