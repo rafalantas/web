@@ -1,0 +1,31 @@
+# Rafał Antas — Personal Website
+
+A small, static portfolio for Rafał Antas, focused on enterprise infrastructure, cloud technologies, and professional experience.
+
+## Preview locally
+
+No package manager, build step, or JavaScript runtime is required. From the repository root, run:
+
+```sh
+python3 -m http.server 4173
+```
+
+Then open <http://localhost:4173>.
+
+## Project structure
+
+- `index.html` — page content and metadata
+- `css/main.css` — responsive site styles
+- `images/rafal.jpg` — existing portrait asset
+- `favicon.ico` — site icon
+- `LICENSE-free.txt` — retained attribution terms for the original Creative CV template
+
+The site uses Google Fonts (Manrope and DM Mono) when a network connection is available, with local sans-serif fallbacks.
+
+## Hosting
+
+This repository is a static site served from its root. It has no framework, build command, or repository-level Cloudflare configuration. Cloudflare Pages project settings are managed in the Cloudflare dashboard and are not changed by edits to this repository. The original template credit remains in the site footer as required by the retained license notice.
+
+## Content notes
+
+The experience timeline is based on the career details already published on the site and confirmed in the referenced conversation. The current Accenture role is shown as **Cloud Migration & Implementation Specialist**. Cloud experience is described as more than eight years, as confirmed by Rafał.
