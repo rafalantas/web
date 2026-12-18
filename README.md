@@ -20,7 +20,7 @@ Then open <http://localhost:4173>.
 - `favicon.svg` — custom RA network mark; `favicon.ico` is retained as a fallback
 - `LICENSE-free.txt` — retained attribution terms for the original Creative CV template
 
-The site uses Google Fonts (Manrope and DM Mono) when a network connection is available, with local sans-serif fallbacks.
+The site uses system font stacks, avoiding a render-blocking third-party font request.
 
 The page title, search description, and social-sharing metadata use the “Rafał Antas on the Net” identity.
 
