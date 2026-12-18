@@ -15,7 +15,7 @@ Then open <http://localhost:4173>.
 ## Project structure
 
 - `index.html` — page content and social metadata
-- `css/main.css` — responsive visual design and motion effects
+- `css/portfolio-v2.css` — responsive visual design and motion effects
 - `js/site.js` — scroll reveals and pointer interactions, with reduced-motion support
 - `images/rafal.jpg` — existing portrait asset, kept unchanged
 - `favicon.svg` — custom RA network mark
