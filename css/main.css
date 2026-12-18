@@ -3,3 +3,22 @@
 @media(max-width:620px){.shell{width:calc(100% - 40px)}.topbar{height:64px;padding:0 20px}.topbar nav{gap:15px}.topbar nav a{font-size:9px}.top-contact{display:none}.hero{height:auto;min-height:0;display:flex;flex-direction:column;align-items:stretch;padding-top:125px;padding-bottom:70px}.hero-copy{padding:0}.hero h1{font-size:82px}.hero-role{font-size:15px}.hero-intro{font-size:13px;max-width:390px}.hero-tags{margin-top:32px}.hero-visual{height:420px;margin:35px -10px 0}.portrait-frame{width:61%;height:80%;right:13%;top:7%}.visual-grid{inset:3% 3% 0}.visual-index{top:0;left:2%}.visual-caption{right:1%;bottom:3%}.orbit-one{right:0;top:18%;width:300px;height:300px}.orbit-two{right:-10%;top:8%;width:400px;height:400px}.scroll-cue{bottom:20px}.section{padding:82px 0}.profile-grid{grid-template-columns:1fr;gap:24px;margin:30px 0 42px}.profile-grid h2{font-size:42px}.profile-copy .lead{font-size:14px}.focus-strip{gap:15px}.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:210px}.experience-heading{display:block;margin:30px 0 38px}.experience-heading h2{font-size:43px}.experience-heading>p{margin-top:17px}.timeline-item{grid-template-columns:1fr 18px;gap:12px;padding-bottom:35px}.timeline-date{grid-column:1;grid-row:1;text-align:left}.timeline-marker{grid-column:2;grid-row:1;margin-top:4px}.timeline-item:not(:last-child):before{left:auto;right:8px;top:15px}.timeline-content{grid-column:1;grid-row:2}.timeline-content h3{font-size:16px}.timeline-content p{font-size:11px}.project-card{padding:30px 24px;min-height:250px}.project-copy h2{font-size:36px}.project-copy>p:not(.eyebrow){max-width:300px}.project-mark{width:76px;height:76px;font-size:22px;flex-shrink:0;margin-left:14px}.project-mark i{height:12px;transform-origin:0 38px}.project-mark b{font-size:7px}.contact-section{padding:70px 0}.contact-inner{display:block}.contact-inner h2{font-size:49px}.contact-button{margin-top:24px}.footer{height:auto;min-height:85px;gap:12px}.footer p{font-size:8px}.footer>a:last-child{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 .timeline-details{display:grid;gap:14px;margin:17px 0 12px;max-width:680px}.timeline-details h4{margin:0 0 5px;color:#dbe5e1;font-size:10px;font-weight:700;letter-spacing:.04em}.timeline-details ul{margin:0;padding-left:17px;color:#9baaad;font-size:10px;line-height:1.75}.timeline-details li+li{margin-top:3px}
+
+/* Lightweight visual polish: system fonts, ambient hero light, and restrained motion. */
+:root{--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--lime:#d8ff66;--blue:#8eb2bb}
+body{background:radial-gradient(ellipse at 82% 13%,rgba(62,107,117,.12),transparent 34%),var(--ink)}
+.topbar{backdrop-filter:blur(14px);background:rgba(16,25,34,.68)}
+.hero:before{content:"";position:absolute;z-index:0;inset:10% -12% 8% 24%;pointer-events:none;background:radial-gradient(ellipse at 58% 48%,rgba(216,255,102,.13),transparent 26%),radial-gradient(ellipse at 74% 40%,rgba(91,160,177,.2),transparent 43%);filter:blur(26px);animation:ambient-drift 12s ease-in-out infinite alternate}
+.hero-copy,.hero-visual{z-index:1}
+.hero h1{background:linear-gradient(112deg,#f0f3f1 22%,#d8ff66 70%,#8eb2bb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.portrait-frame{box-shadow:0 28px 90px rgba(0,0,0,.42),0 0 52px rgba(142,178,187,.12)}
+.visual-orbit{border-color:rgba(216,255,102,.22);animation:orbit-turn 38s linear infinite}
+.orbit-two{animation-direction:reverse;animation-duration:54s}
+.visual-grid{mask-image:linear-gradient(135deg,#000 20%,rgba(0,0,0,.25) 80%,transparent)}
+.expertise-card,.project-card,.timeline-content{transition:transform .28s ease,border-color .28s ease,background-color .28s ease,box-shadow .28s ease}
+.expertise-card:hover,.project-card:hover{transform:translateY(-5px);border-color:rgba(216,255,102,.42);box-shadow:0 20px 55px rgba(0,0,0,.2)}
+a:focus-visible{outline:2px solid var(--lime);outline-offset:4px;border-radius:3px}
+@keyframes ambient-drift{from{transform:translate3d(-1%,0,0) scale(.98);opacity:.72}to{transform:translate3d(1%,1%,0) scale(1.04);opacity:1}}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+@media(max-width:620px){.hero:before{inset:28% -28% 8% 4%;filter:blur(20px)}.topbar{backdrop-filter:blur(10px)}}
+@media(prefers-reduced-motion:reduce){.hero:before,.visual-orbit{animation:none}.expertise-card,.project-card,.timeline-content{transition:none}}
