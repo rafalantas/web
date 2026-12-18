@@ -20,7 +20,7 @@ Then open <http://localhost:4173>.
 - `images/rafal.jpg` — existing portrait asset, kept unchanged
 - `favicon.svg` — custom RA network mark
 
-The page uses system fonts and has no external runtime dependencies. CSS transforms and opacity power the animation; reduced-motion preferences disable it. The site remains a static root-served project, with no repository-level Cloudflare configuration or build command. Cloudflare Pages project settings are managed in the Cloudflare dashboard.
+The page uses system fonts and has no external runtime dependencies. Cloudflare Pages applies `Cache-Control: no-cache, must-revalidate` to static responses so browsers revalidate assets after each deployment. CSS transforms and opacity power the animation; reduced-motion preferences disable it. The site remains a static root-served project, with no repository-level Cloudflare configuration or build command. Cloudflare Pages project settings are managed in the Cloudflare dashboard.
 
 ## Content notes
 
