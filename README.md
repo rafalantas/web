@@ -1,10 +1,10 @@
 # Rafał Antas — Personal Website
 
-A small, static portfolio for Rafał Antas, focused on enterprise infrastructure, cloud technologies, and professional experience.
+A lightweight, custom static portfolio focused on cloud migration, Azure operations, enterprise infrastructure, and automation.
 
 ## Preview locally
 
-No package manager, build step, or JavaScript runtime is required. From the repository root, run:
+No package manager, framework, or build step is required. From the repository root, run:
 
 ```sh
 python3 -m http.server 4173
@@ -14,20 +14,14 @@ Then open <http://localhost:4173>.
 
 ## Project structure
 
-- `index.html` — page content and metadata
-- `css/main.css` — responsive site styles
-- `images/rafal.jpg` — existing portrait asset
-- `favicon.svg` — custom RA network mark; `favicon.ico` is retained as a fallback
-- `LICENSE-free.txt` — retained attribution terms for the original Creative CV template
+- `index.html` — page content and social metadata
+- `css/main.css` — responsive visual design and motion effects
+- `js/site.js` — scroll reveals and pointer interactions, with reduced-motion support
+- `images/rafal.jpg` — existing portrait asset, kept unchanged
+- `favicon.svg` — custom RA network mark
 
-The site uses system font stacks, avoiding a render-blocking third-party font request.
-
-The page title, search description, and social-sharing metadata use the “Rafał Antas on the Net” identity.
-
-## Hosting
-
-This repository is a static site served from its root. It has no framework, build command, or repository-level Cloudflare configuration. Cloudflare Pages project settings are managed in the Cloudflare dashboard and are not changed by edits to this repository. The original template credit remains in the site footer as required by the retained license notice.
+The page uses system fonts and has no external runtime dependencies. CSS transforms and opacity power the animation; reduced-motion preferences disable it. The site remains a static root-served project, with no repository-level Cloudflare configuration or build command. Cloudflare Pages project settings are managed in the Cloudflare dashboard.
 
 ## Content notes
 
-The experience timeline retains the role titles and dates aligned with Rafał's LinkedIn profile. Descriptions use responsibilities published on the previous site and confirmed in the conversation, including PowerShell patching automation for more than 8,000 servers, 24/7 on-call support, client technology-lead responsibilities, on-premises-to-Azure migration and operations, monitoring, development and database restore environments built from production using Azure DevOps pipelines and Bicep, and Active Directory remediation following an attempted intrusion. The current Accenture role is shown as **Cloud Migration & Implementation Specialist**. Cloud experience is described as more than eight years, as confirmed by Rafał. AI and machine learning are presented as interests in infrastructure, not as an unverified claim of professional specialization.
+The experience timeline retains titles and dates aligned with Rafał's LinkedIn profile. Responsibilities include PowerShell patching automation for more than 8,000 servers, 24/7 on-call support, client technology-lead responsibilities, on-premises-to-Azure migration and operations, monitoring, development and database restore environments built from production using Azure DevOps pipelines and Bicep, and Active Directory remediation following an attempted intrusion. The current Accenture role is **Cloud Migration & Implementation Specialist**. Cloud experience is described as more than eight years. AI and machine learning are presented as interests in infrastructure, not as an unverified claim of professional specialization.
