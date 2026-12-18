@@ -15,12 +15,12 @@ Then open <http://localhost:4173>.
 ## Project structure
 
 - `index.html` — page content and social metadata
-- `css/main.css` — responsive visual design and motion effects
+- `css/portfolio-v2.css` — responsive visual design and motion effects
 - `js/site.js` — scroll reveals and pointer interactions, with reduced-motion support
 - `images/rafal.jpg` — existing portrait asset, kept unchanged
 - `favicon.svg` — custom RA network mark
 
-The page uses system fonts and has no external runtime dependencies. CSS transforms and opacity power the animation; reduced-motion preferences disable it. The site remains a static root-served project, with no repository-level Cloudflare configuration or build command. Cloudflare Pages project settings are managed in the Cloudflare dashboard.
+The page uses system fonts and has no external runtime dependencies. Cloudflare Pages applies `Cache-Control: no-cache, must-revalidate` to static responses so browsers revalidate assets after each deployment. CSS transforms and opacity power the animation; reduced-motion preferences disable it. The site remains a static root-served project, with no repository-level Cloudflare configuration or build command. Cloudflare Pages project settings are managed in the Cloudflare dashboard.
 
 ## Content notes
 
