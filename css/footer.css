@@ -1,0 +1,106 @@
+/* Full-width footer: a quiet, intentional end to the page. */
+.footer{
+  position:relative;
+  width:100%;
+  min-height:104px;
+  margin:0;
+  padding:0;
+  border-top:1px solid rgba(185,215,223,.12);
+  background:linear-gradient(180deg,#091722 0%,#07111c 100%);
+}
+.footer:before{
+  content:"";
+  position:absolute;
+  top:-1px;
+  left:0;
+  right:0;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(115,229,232,.28) 32%,rgba(216,255,102,.16) 68%,transparent);
+  pointer-events:none;
+}
+.footer-inner{
+  min-height:104px;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  align-items:center;
+  gap:24px;
+}
+.footer-brand{width:max-content}
+.footer-brand .brand-mark{
+  width:34px;
+  height:34px;
+  border-radius:11px;
+  box-shadow:0 0 22px rgba(115,229,232,.08);
+}
+.footer-signature{
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  color:#d5e0e2;
+  font:9px var(--mono);
+  letter-spacing:.09em;
+  white-space:nowrap;
+}
+.footer-signature b{
+  color:#718792;
+  font-weight:400;
+}
+.footer .back-top{
+  justify-self:end;
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  color:#91a5b1;
+  font:9px var(--mono);
+  letter-spacing:.1em;
+  transition:color .22s ease,transform .22s ease;
+}
+.footer .back-top i{
+  width:29px;
+  height:29px;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(115,229,232,.25);
+  border-radius:50%;
+  color:var(--cyan);
+  font:14px var(--sans);
+  font-style:normal;
+  transition:background .22s ease,border-color .22s ease,transform .22s ease;
+}
+.footer .back-top:hover{color:var(--acid);transform:translateY(-2px)}
+.footer .back-top:hover i{
+  background:rgba(115,229,232,.08);
+  border-color:rgba(115,229,232,.55);
+  transform:translateY(-2px);
+}
+@media(max-width:700px){
+  .footer-inner{
+    min-height:0;
+    grid-template-columns:1fr auto;
+    gap:18px 12px;
+    padding-top:22px;
+    padding-bottom:22px;
+  }
+  .footer-signature{
+    grid-column:1;
+    grid-row:2;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+    gap:5px 8px;
+    font-size:8px;
+  }
+  .footer .back-top{
+    grid-column:2;
+    grid-row:1 / span 2;
+  }
+}
+@media(max-width:420px){
+  .footer-signature{white-space:normal;line-height:1.6}
+  .footer .back-top{gap:7px;font-size:8px}
+  .footer .back-top i{width:26px;height:26px}
+}
+@media(prefers-reduced-motion:reduce){
+  .footer .back-top,.footer .back-top i{transition:none}
+}
