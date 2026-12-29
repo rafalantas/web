@@ -1,0 +1,78 @@
+/* Scroll storytelling: orientation, pacing and timeline continuity. */
+.scroll-progress{
+  position:fixed;
+  z-index:30;
+  inset:0 0 auto;
+  height:2px;
+  pointer-events:none;
+  background:rgba(185,215,223,.08);
+}
+.scroll-progress span{
+  display:block;
+  width:100%;
+  height:100%;
+  background:linear-gradient(90deg,var(--cyan),var(--acid));
+  transform:scaleX(0);
+  transform-origin:left center;
+  will-change:transform;
+}
+.topbar nav a{
+  transition:color .25s ease,opacity .25s ease;
+}
+.topbar nav a[aria-current="location"]{
+  color:var(--acid);
+}
+.topbar nav a[aria-current="location"]:after{
+  right:0;
+  background:linear-gradient(90deg,var(--acid),var(--cyan));
+}
+html{scroll-behavior:smooth}
+main>section[id]{scroll-margin-top:96px}
+.section-kicker i{transition:width .45s ease,opacity .45s ease}
+.reveal{
+  backface-visibility:hidden;
+}
+.js .reveal{
+  transition:
+    opacity .68s cubic-bezier(.2,.65,.25,1),
+    transform .68s cubic-bezier(.2,.65,.25,1);
+}
+.js .timeline .role{
+  transition-delay:calc(var(--reveal-order,0) * 55ms);
+}
+.timeline{
+  isolation:isolate;
+}
+.timeline:before{
+  transform:scaleY(0);
+  transform-origin:top;
+  transition:transform 1.15s cubic-bezier(.2,.7,.2,1);
+}
+.timeline.is-active:before{transform:scaleY(1)}
+.role-marker i{
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+}
+.role.is-visible .role-marker i{transform:scale(1.12)}
+.experience:after{
+  opacity:0;
+  transition:opacity .8s ease .25s;
+}
+.experience.is-active:after{opacity:1}
+.contact{
+  isolation:isolate;
+}
+.contact:before{
+  opacity:.82;
+  transition:opacity .8s ease;
+}
+@media(max-width:620px){
+  main>section[id]{scroll-margin-top:76px}
+  .scroll-progress{height:2px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .scroll-progress span{will-change:auto}
+  .timeline:before{transform:none;transition:none}
+  .js .timeline .role{transition-delay:0ms}
+  .topbar nav a,.section-kicker i,.role-marker i,.experience:after{transition:none}
+}
