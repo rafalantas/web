@@ -32,3 +32,12 @@
 .js .reveal.is-visible{opacity:1;transform:none}
 .js .focus-card:nth-child(n){transition-delay:0s}
 @media(max-width:620px){.focus-section{padding-bottom:55px}.experience{padding-top:55px}.profile-copy{font-size:14px}.profile-copy .lead{font-size:16px}.section-heading p,.role-body p,.focus-card p,.role-body li{font-size:12px}.role{padding-bottom:30px}.side-note{margin-bottom:65px}}
+
+
+/* Accessibility and interaction refinements */
+.skip-link{position:fixed;left:16px;top:12px;z-index:100;padding:10px 14px;background:var(--acid);color:#10170b;font:600 12px var(--mono);transform:translateY(-160%);transition:transform .2s ease}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:2px solid var(--acid);outline-offset:4px}
+.topbar nav a:focus-visible,.brand:focus-visible,.button:focus-visible,.quiet-link:focus-visible,.nav-contact:focus-visible,.scroll-hint:focus-visible,.back-top:focus-visible{border-radius:3px}
+@media(hover:hover) and (pointer:fine){.skill-marquee:hover .marquee-track{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.hero-stage{transition:none}}
