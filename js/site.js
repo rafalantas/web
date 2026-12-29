@@ -14,7 +14,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    }, { threshold: 0.06, rootMargin: '0px 0px -7% 0px' });
     revealItems.forEach((item) => revealObserver.observe(item));
   }
 
