@@ -38,6 +38,11 @@ class PortfolioParser(HTMLParser):
 
     def handle_starttag(self, tag, raw_attrs):
         attrs = dict(raw_attrs)
+        element_id = attrs.get("id")
+        if element_id:
+            if element_id in self.ids:
+                ERRORS.append(f"Duplicate id: {element_id}")
+            self.ids.add(element_id)
         if tag == "html":
             self.lang = attrs.get("lang")
         if tag == "meta":
