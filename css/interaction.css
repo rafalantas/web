@@ -57,7 +57,7 @@ main>section[id]{scroll-margin-top:96px}
   opacity:0;
   transition:opacity .8s ease .25s;
 }
-.experience .section-heading.is-visible~.timeline.is-active+*:after{opacity:1}
+.experience.is-active:after{opacity:1}
 .contact{
   isolation:isolate;
 }
