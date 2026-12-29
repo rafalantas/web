@@ -25,7 +25,7 @@
   window.addEventListener('resize', requestScrollUpdate, { passive: true });
   updateScrollProgress();
 
-  if ('IntersectionObserver' in window && navLinks.length && !reducedMotion) {
+  if ('IntersectionObserver' in window && navLinks.length) {
     const sectionObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
@@ -63,6 +63,7 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             timeline.classList.add('is-active');
+            timeline.closest('.experience')?.classList.add('is-active');
             observer.unobserve(entry.target);
           }
         });
